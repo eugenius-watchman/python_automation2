@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+python_automation/
+
+# Downloads and logs
+downloads/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Sensitive config
+*.env
+config.ini
+secrets.py
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
