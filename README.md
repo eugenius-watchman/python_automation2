@@ -6,25 +6,19 @@ A robust, feature-rich YouTube video downloader built in Python with comprehensi
 **Version**: 1.0.0  
 **Date**: 2026
 
----
-
 ## Features
-
-- ✅ Download videos in highest or lowest quality
-- ✅ Select specific resolution (e.g., 720p, 1080p)
-- ✅ Batch download from text file containing URLs
-- ✅ Real-time progress bar with percentage
-- ✅ Video information preview before download
-- ✅ Comprehensive logging (download_log.txt)
-- ✅ Download statistics tracking
-- ✅ Custom output filename support
-- ✅ Interactive CLI mode
-- ✅ Professional argument parsing
-
----
+- Download videos in highest or lowest quality
+- Select specific resolution (e.g., 720p, 1080p)
+- Batch download from text file containing URLs
+- Real-time progress bar with percentage
+- Video information preview before download
+- Comprehensive logging (download_log.txt)
+- Download statistics tracking
+- Custom output filename support
+- Interactive CLI mode
+- Professional argument parsing
 
 ## Installation
-
 ### Prerequisites
 - Python 3.6 or higher
 - pip package manager
@@ -87,8 +81,8 @@ python yt_downloader.py -b urls.txt -q 720p
 python_automation2/
 ├── yt_downloader.py       # Main application
 ├── yt_downloader2.py      # Alternative version
-├── downloads/             # Downloaded videos ...created automatically)
-├── download_log.txt       # Activity log ...created automatically)
+├── downloads/             # Downloaded videos ...created automatically
+├── download_log.txt       # Activity log ...created automatically
 └── README.md              # This file
 
 # Logging
